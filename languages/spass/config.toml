@@ -1,0 +1,11 @@
+name = "SPASS"
+grammar = "spass"
+path_suffixes = ["dfg", "sps", "spass", "p"]
+line_comments = ["% "]
+brackets = [
+  { start = "(", end = ")", close = true, newline = true },
+  { start = "[", end = "]", close = true, newline = true },
+  { start = "{", end = "}", close = true, newline = true },
+  { start = "{*", end = "*}", close = true, newline = false, not_in = ["comment", "string"] },
+]
+tab_size = 2

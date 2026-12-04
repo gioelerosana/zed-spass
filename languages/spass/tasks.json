@@ -1,0 +1,9 @@
+[
+  {
+    "label": "Run SPASS: $ZED_FILENAME",
+    "command": "SPASS",
+    "args": ["$ZED_FILE"],
+    "use_new_terminal": false,
+    "reveal": "always"
+  }
+]

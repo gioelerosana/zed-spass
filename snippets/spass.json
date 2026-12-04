@@ -1,0 +1,102 @@
+{
+  "begin_problem": {
+    "prefix": "begin_problem",
+    "body": [
+      "%https://webspass.spass-prover.org/",
+      "begin_problem($1).",
+      "\tlist_of_descriptions.",
+      "\tname({*name*}).",
+      "\tauthor({*author*}).",
+      "\tstatus(unsatisfiable).",
+      "\tdescription({*description*}).",
+      "\tend_of_list.",
+      "",
+      "\tlist_of_symbols.",
+      "\t\tfunctions[($2,)].",
+      "\t\tpredicates[($3,)].",
+      "\tend_of_list.",
+      "",
+      "\tlist_of_formulae(axioms).",
+      "\t\t$0",
+      "\tend_of_list.",
+      "",
+      "\tlist_of_formulae(conjectures).",
+      "\t\t",
+      "\tend_of_list.",
+      "",
+      "\tlist_of_settings(SPASS).",
+      "\t{*",
+      "\tset_flag(PGiven,1).",
+      "\tset_flag(PProblem,0).",
+      "\t*}",
+      "\tend_of_list.",
+      "end_problem."
+    ]
+  },
+  "or": {
+    "prefix": "or",
+    "body": [
+      "or($0,)"
+    ]
+  },
+  "and": {
+    "prefix": "and",
+    "body": [
+      "and($0,)"
+    ]
+  },
+  "implies": {
+    "prefix": "implies",
+    "body": [
+      "implies($0,)"
+    ]
+  },
+  "equiv": {
+    "prefix": "equiv",
+    "body": [
+      "equiv($0,)"
+    ]
+  },
+  "equal": {
+    "prefix": "equal",
+    "body": [
+      "equal($0,)"
+    ]
+  },
+  "forall": {
+    "prefix": "forall",
+    "body": [
+      "forall([$0],)"
+    ]
+  },
+  "exists": {
+    "prefix": "exists",
+    "body": [
+      "exists([$0],)"
+    ]
+  },
+  "not": {
+    "prefix": "not",
+    "body": [
+      "not($0)"
+    ]
+  },
+  "functions": {
+    "prefix": "functions",
+    "body": [
+      "functions[($0,)]."
+    ]
+  },
+  "predicates": {
+    "prefix": "predicates",
+    "body": [
+      "predicates[($0,)]."
+    ]
+  },
+  "formula": {
+    "prefix": "formula",
+    "body": [
+      "formula($0)."
+    ]
+  }
+}

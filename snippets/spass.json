@@ -12,8 +12,8 @@
       "\tend_of_list.",
       "",
       "\tlist_of_symbols.",
-      "\t\tfunctions[($2,)].",
-      "\t\tpredicates[($3,)].",
+      "\t\tfunctions[($2, $3)].",
+      "\t\tpredicates[($4, $5)].",
       "\tend_of_list.",
       "",
       "\tlist_of_formulae(axioms).",
@@ -84,13 +84,13 @@
   "functions": {
     "prefix": "functions",
     "body": [
-      "functions[($0,)]."
+      "functions[($1, $2)]."
     ]
   },
   "predicates": {
     "prefix": "predicates",
     "body": [
-      "predicates[($0,)]."
+      "predicates[($1, $2)]."
     ]
   },
   "formula": {

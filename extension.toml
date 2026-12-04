@@ -11,3 +11,7 @@ snippets = "snippets/spass.json"
 [grammars.spass]
 repository = "https://github.com/gioelerosana/tree-sitter-spass"
 rev = "9d0499b9b1be6be28285943285327bf9264868ba"
+
+[language_servers.spass-lsp]
+name = "SPASS symbols"
+languages = ["SPASS"]
